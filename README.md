@@ -256,12 +256,11 @@ Pendiente de incorporar el enlace del video final.
 
 ## 14. Presentación
 
+[Consultar diapositivas de sustentación del Grupo 4](./Presentaci%C3%B3n%20Grupo%204.pdf)
 
-## 14. Presentación
-
-[Consultar diapositivas de sustentación del Grupo 4](./Presentacion_Grupo4.pdf)
 ---
 
 Proyecto académico desarrollado por el Grupo 4.
 
 Ciencia de Datos y Machine Learning — ESPOL, 2026.
+
