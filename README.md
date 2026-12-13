@@ -256,8 +256,10 @@ Pendiente de incorporar el enlace del video final.
 
 ## 14. Presentación
 
-Pendiente de incorporar las diapositivas de sustentación.
 
+## 14. Presentación
+
+[Consultar diapositivas de sustentación del Grupo 4](./Presentacion_Grupo4.pdf)
 ---
 
 Proyecto académico desarrollado por el Grupo 4.
