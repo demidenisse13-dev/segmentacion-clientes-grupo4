@@ -252,7 +252,9 @@ Como trabajo futuro se propone incorporar transacciones recientes, evaluar otros
 
 ## 13. Video demostrativo
 
-Pendiente de incorporar el enlace del video final.
+En el siguiente video se presenta la metodología del proyecto, los resultados de Machine Learning, el funcionamiento del dashboard interactivo y los principales hallazgos comerciales.
+
+[Ver video demostrativo del Grupo 4 en YouTube](https://youtu.be/fPoIc7Aiumo)
 
 ## 14. Presentación
 
